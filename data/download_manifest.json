@@ -1,0 +1,54 @@
+{
+  "description": "Processed web-viewer data split into GitHub-safe ZIP archives.",
+  "maxArchiveBytes": 99614720,
+  "archives": [
+    {
+      "label": "2026-04-28 Preliminary",
+      "file": "data/downloads/navfac_tsunami_processed_web_data_20260428_Preliminary.zip",
+      "sizeBytes": 11826696,
+      "trialCount": 10
+    },
+    {
+      "label": "2026-04-29 Solitary",
+      "file": "data/downloads/navfac_tsunami_processed_web_data_20260429_Solitary.zip",
+      "sizeBytes": 19078430,
+      "trialCount": 16
+    },
+    {
+      "label": "2026-04-30",
+      "file": "data/downloads/navfac_tsunami_processed_web_data_20260430.zip",
+      "sizeBytes": 21509448,
+      "trialCount": 18
+    },
+    {
+      "label": "2026-05-01",
+      "file": "data/downloads/navfac_tsunami_processed_web_data_20260501.zip",
+      "sizeBytes": 23687063,
+      "trialCount": 20
+    },
+    {
+      "label": "2026-05-01 Angled Solitary",
+      "file": "data/downloads/navfac_tsunami_processed_web_data_20260501_AngledSolitary.zip",
+      "sizeBytes": 2382153,
+      "trialCount": 2
+    },
+    {
+      "label": "2026-05-04",
+      "file": "data/downloads/navfac_tsunami_processed_web_data_20260504.zip",
+      "sizeBytes": 25898508,
+      "trialCount": 22
+    },
+    {
+      "label": "2026-05-05 Extra Piles",
+      "file": "data/downloads/navfac_tsunami_processed_web_data_20260505_ExtraPiles.zip",
+      "sizeBytes": 21302871,
+      "trialCount": 18
+    },
+    {
+      "label": "2026-05-06 Extra Piles",
+      "file": "data/downloads/navfac_tsunami_processed_web_data_20260506_ExtraPiles.zip",
+      "sizeBytes": 26344069,
+      "trialCount": 22
+    }
+  ]
+}

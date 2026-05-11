@@ -1,0 +1,4723 @@
+{
+  "generatedFrom": [
+    "data\\raw\\20260428_Preliminary",
+    "data\\raw\\20260429_Solitary",
+    "data\\raw\\20260430",
+    "data\\raw\\20260501",
+    "data\\raw\\20260501_AngledSolitary",
+    "data\\raw\\20260504",
+    "data\\raw\\20260505_ExtraPiles",
+    "data\\raw\\20260506_ExtraPiles"
+  ],
+  "windowSeconds": [
+    -5.0,
+    55.0
+  ],
+  "interpolationDtSeconds": 0.016666666666666666,
+  "baselineSeconds": 10.0,
+  "waveTimeReference": {
+    "channel": "wg8",
+    "lowpassCutoffHz": 10.0,
+    "lowpassCutoffPeriodSeconds": 0.1,
+    "method": "max wg8 crest after first wmstart pulse; fixed-time fallback only if wmstart is unavailable",
+    "wmstartThresholdVolts": 2.0,
+    "searchDurationAfterWmstartSeconds": 60.0,
+    "fallbackMaxRawReferenceTimeSeconds": 60.0,
+    "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+  },
+  "days": [
+    {
+      "id": "20260428_Preliminary",
+      "label": "2026-04-28 Preliminary",
+      "trials": [
+        {
+          "id": "20260428_Preliminary::Trial01",
+          "label": "Trial01",
+          "day": "20260428_Preliminary",
+          "file": "data/20260428_Preliminary_Trial01.json",
+          "description": "Preliminary waves; solitary; duration=3min;",
+          "conditions": "H=0.05m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44678.8852_pxi3_analog_leader.txt",
+            "follower": "44678.8852_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 22690,
+            "followerRows": 6008,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 41.8,
+            "crestElevationMeters": 0.04691085,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.54,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.54,
+              "searchStopSeconds": 92.54,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260428_Preliminary::Trial02",
+          "label": "Trial02",
+          "day": "20260428_Preliminary",
+          "file": "data/20260428_Preliminary_Trial02.json",
+          "description": "Preliminary waves; solitary; duration=3min;",
+          "conditions": "H=0.10m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44678.8919_pxi3_analog_leader.txt",
+            "follower": "44678.8919_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.32,
+            "crestElevationMeters": 0.09614877,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.83,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.83,
+              "searchStopSeconds": 92.83,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260428_Preliminary::Trial03",
+          "label": "Trial03",
+          "day": "20260428_Preliminary",
+          "file": "data/20260428_Preliminary_Trial03.json",
+          "description": "Preliminary waves; solitary; duration=3min;",
+          "conditions": "H=0.20m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44678.9026_pxi3_analog_leader.txt",
+            "follower": "44678.9026_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.27,
+            "crestElevationMeters": 0.19390596,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.12,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.11,
+              "searchStopSeconds": 93.12,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260428_Preliminary::Trial04",
+          "label": "Trial04",
+          "day": "20260428_Preliminary",
+          "file": "data/20260428_Preliminary_Trial04.json",
+          "description": "Preliminary waves; solitary; duration=3min;",
+          "conditions": "H=0.20m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44678.9309_pxi3_analog_leader.txt",
+            "follower": "44678.9309_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.12,
+            "crestElevationMeters": 0.19476042,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.97,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.97,
+              "searchStopSeconds": 92.97,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260428_Preliminary::Trial05",
+          "label": "Trial05",
+          "day": "20260428_Preliminary",
+          "file": "data/20260428_Preliminary_Trial05.json",
+          "description": "Preliminary waves; solitary; duration=3min;",
+          "conditions": "H=0.30m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44678.9391_pxi3_analog_leader.txt",
+            "follower": "44678.9391_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.78,
+            "crestElevationMeters": 0.28551301,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.31,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.31,
+              "searchStopSeconds": 93.31,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260428_Preliminary::Trial06",
+          "label": "Trial06",
+          "day": "20260428_Preliminary",
+          "file": "data/20260428_Preliminary_Trial06.json",
+          "description": "Preliminary waves; solitary; duration=3min;",
+          "conditions": "H=0.40m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44678.9466_pxi3_analog_leader.txt",
+            "follower": "44678.9466_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.58,
+            "crestElevationMeters": 0.37463414,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.56,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.56,
+              "searchStopSeconds": 92.56,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260428_Preliminary::Trial07",
+          "label": "Trial07",
+          "day": "20260428_Preliminary",
+          "file": "data/20260428_Preliminary_Trial07.json",
+          "description": "Preliminary waves; distorted error function displacement; duration=3min;",
+          "conditions": "S=2m; sf=500; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44678.9546_pxi3_analog_leader.txt",
+            "follower": "44678.9546_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 79.22,
+            "crestElevationMeters": 0.08309286,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.42,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.42,
+              "searchStopSeconds": 93.42,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260428_Preliminary::Trial08",
+          "label": "Trial08",
+          "day": "20260428_Preliminary",
+          "file": "data/20260428_Preliminary_Trial08.json",
+          "description": "Preliminary waves; distorted error function displacement; duration=3min;",
+          "conditions": "S=2m; sf=300; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44678.9605_pxi3_analog_leader.txt",
+            "follower": "44678.9605_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.13,
+            "crestElevationMeters": 0.11683144,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.62,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.61,
+              "searchStopSeconds": 93.62,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260428_Preliminary::Trial09",
+          "label": "Trial09",
+          "day": "20260428_Preliminary",
+          "file": "data/20260428_Preliminary_Trial09.json",
+          "description": "Preliminary waves; distorted error function displacement; duration=3min;",
+          "conditions": "S=2m; sf=150; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44678.9728_pxi3_analog_leader.txt",
+            "follower": "44678.9728_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 51.49,
+            "crestElevationMeters": 0.23436341,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 34.28,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 34.28,
+              "searchStopSeconds": 94.28,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260428_Preliminary::Trial10",
+          "label": "Trial10",
+          "day": "20260428_Preliminary",
+          "file": "data/20260428_Preliminary_Trial10.json",
+          "description": "Preliminary waves; distorted error function displacement; duration=3min;",
+          "conditions": "H=0.2m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44678.9916_pxi3_analog_leader.txt",
+            "follower": "44678.9916_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 12300,
+            "followerRows": 12078,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.81,
+            "crestElevationMeters": 0.19398708,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.65,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.65,
+              "searchStopSeconds": 92.65,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20260429_Solitary",
+      "label": "2026-04-29 Solitary",
+      "trials": [
+        {
+          "id": "20260429_Solitary::Trial01",
+          "label": "Trial01",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial01.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.7174_pxi3_analog_leader.txt",
+            "follower": "44679.7174_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.96,
+            "crestElevationMeters": 0.19758292,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.8,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.79,
+              "searchStopSeconds": 92.8,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial02",
+          "label": "Trial02",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial02.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.7321_pxi3_analog_leader.txt",
+            "follower": "44679.7321_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.95,
+            "crestElevationMeters": 0.19717778,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.79,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.79,
+              "searchStopSeconds": 92.79,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial03",
+          "label": "Trial03",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial03.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.7457_pxi3_analog_leader.txt",
+            "follower": "44679.7457_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.03,
+            "crestElevationMeters": 0.19682035,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.87,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.86,
+              "searchStopSeconds": 92.87,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial04",
+          "label": "Trial04",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial04.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.7592_pxi3_analog_leader.txt",
+            "follower": "44679.7592_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.23,
+            "crestElevationMeters": 0.19689417,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.07,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.07,
+              "searchStopSeconds": 93.07,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial05",
+          "label": "Trial05",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial05.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.7728_pxi3_analog_leader.txt",
+            "follower": "44679.7728_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.6,
+            "crestElevationMeters": 0.19683799,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.44,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.44,
+              "searchStopSeconds": 92.44,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial06",
+          "label": "Trial06",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial06.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.7871_pxi3_analog_leader.txt",
+            "follower": "44679.7870_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.55,
+            "crestElevationMeters": 0.19690981,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.39,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.39,
+              "searchStopSeconds": 93.39,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial07",
+          "label": "Trial07",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial07.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.8476_pxi3_analog_leader.txt",
+            "follower": "44679.8476_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.96,
+            "crestElevationMeters": 0.19560378,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.79,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.79,
+              "searchStopSeconds": 92.79,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial08",
+          "label": "Trial08",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial08.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.8639_pxi3_analog_leader.txt",
+            "follower": "44679.8638_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.13,
+            "crestElevationMeters": 0.195306,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.98,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.97,
+              "searchStopSeconds": 92.98,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial09",
+          "label": "Trial09",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial09.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.8794_pxi3_analog_leader.txt",
+            "follower": "44679.8794_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.88,
+            "crestElevationMeters": 0.19514517,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.73,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.72,
+              "searchStopSeconds": 92.73,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial10",
+          "label": "Trial10",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial10.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.9023_pxi3_analog_leader.txt",
+            "follower": "44679.9023_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.99,
+            "crestElevationMeters": 0.19413832,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.83,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.83,
+              "searchStopSeconds": 92.83,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial11",
+          "label": "Trial11",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial11.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.9168_pxi3_analog_leader.txt",
+            "follower": "44679.9168_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.16,
+            "crestElevationMeters": 0.1943834,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.0,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.0,
+              "searchStopSeconds": 93.0,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial12",
+          "label": "Trial12",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial12.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.9326_pxi3_analog_leader.txt",
+            "follower": "44679.9326_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.93,
+            "crestElevationMeters": 0.19434898,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.77,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.77,
+              "searchStopSeconds": 92.78,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial13",
+          "label": "Trial13",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial13.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.9475_pxi3_analog_leader.txt",
+            "follower": "44679.9475_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.21,
+            "crestElevationMeters": 0.19434401,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.06,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.06,
+              "searchStopSeconds": 93.06,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial14",
+          "label": "Trial14",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial14.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.9618_pxi3_analog_leader.txt",
+            "follower": "44679.9618_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.04,
+            "crestElevationMeters": 0.19388585,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.88,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.88,
+              "searchStopSeconds": 93.88,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial15",
+          "label": "Trial15",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial15.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.9760_pxi3_analog_leader.txt",
+            "follower": "44679.9760_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.08,
+            "crestElevationMeters": 0.19377247,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.93,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.93,
+              "searchStopSeconds": 92.93,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260429_Solitary::Trial16",
+          "label": "Trial16",
+          "day": "20260429_Solitary",
+          "file": "data/20260429_Solitary_Trial16.json",
+          "description": "Solitary waves; tsunami; duration=3min;",
+          "conditions": "H=0.200m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44679.9895_pxi3_analog_leader.txt",
+            "follower": "44679.9895_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.85,
+            "crestElevationMeters": 0.19353795,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.7,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.7,
+              "searchStopSeconds": 92.7,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20260430",
+      "label": "2026-04-30",
+      "trials": [
+        {
+          "id": "20260430::Trial01",
+          "label": "Trial01",
+          "day": "20260430",
+          "file": "data/20260430_Trial01.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.100 m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.6894_pxi3_analog_leader.txt",
+            "follower": "44680.6894_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.82,
+            "crestElevationMeters": 0.09981655,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.28,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.28,
+              "searchStopSeconds": 93.28,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial02",
+          "label": "Trial02",
+          "day": "20260430",
+          "file": "data/20260430_Trial02.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.100 m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.7040_pxi3_analog_leader.txt",
+            "follower": "44680.7040_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.58,
+            "crestElevationMeters": 0.09915451,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.05,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.04,
+              "searchStopSeconds": 93.05,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial03",
+          "label": "Trial03",
+          "day": "20260430",
+          "file": "data/20260430_Trial03.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.300 m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.7170_pxi3_analog_leader.txt",
+            "follower": "44680.7170_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.42,
+            "crestElevationMeters": 0.29247238,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.95,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.95,
+              "searchStopSeconds": 93.95,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial04",
+          "label": "Trial04",
+          "day": "20260430",
+          "file": "data/20260430_Trial04.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.300 m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.7323_pxi3_analog_leader.txt",
+            "follower": "44680.7323_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.61,
+            "crestElevationMeters": 0.29250802,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.13,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.13,
+              "searchStopSeconds": 93.13,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial05",
+          "label": "Trial05",
+          "day": "20260430",
+          "file": "data/20260430_Trial05.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.400 m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.7481_pxi3_analog_leader.txt",
+            "follower": "44680.7481_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.24,
+            "crestElevationMeters": 0.3832571,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.22,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.22,
+              "searchStopSeconds": 93.22,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial06",
+          "label": "Trial06",
+          "day": "20260430",
+          "file": "data/20260430_Trial06.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.400 m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.7632_pxi3_analog_leader.txt",
+            "follower": "44680.7631_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.56,
+            "crestElevationMeters": 0.38228236,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.51,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.51,
+              "searchStopSeconds": 93.51,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial07",
+          "label": "Trial07",
+          "day": "20260430",
+          "file": "data/20260430_Trial07.json",
+          "description": "Distorted error function displacement; file displacement; duration=3min;",
+          "conditions": "s=2m; h=0.875m; sf=300; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44680.7783_pxi3_analog_leader.txt",
+            "follower": "44680.7783_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.53,
+            "crestElevationMeters": 0.11869082,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.93,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.93,
+              "searchStopSeconds": 93.93,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial08",
+          "label": "Trial08",
+          "day": "20260430",
+          "file": "data/20260430_Trial08.json",
+          "description": "Distorted error function displacement; file displacement; duration=3min;",
+          "conditions": "s=2m; h=0.875m; sf=300; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44680.7899_pxi3_analog_leader.txt",
+            "follower": "44680.7899_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.32,
+            "crestElevationMeters": 0.1182807,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.78,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.78,
+              "searchStopSeconds": 93.78,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial09",
+          "label": "Trial09",
+          "day": "20260430",
+          "file": "data/20260430_Trial09.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.10m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.8473_pxi3_analog_leader.txt",
+            "follower": "44680.8473_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.59,
+            "crestElevationMeters": 0.09743845,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.06,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.06,
+              "searchStopSeconds": 93.06,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial10",
+          "label": "Trial10",
+          "day": "20260430",
+          "file": "data/20260430_Trial10.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.10m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.8592_pxi3_analog_leader.txt",
+            "follower": "44680.8592_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.41,
+            "crestElevationMeters": 0.09739517,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.87,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.86,
+              "searchStopSeconds": 92.87,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial11",
+          "label": "Trial11",
+          "day": "20260430",
+          "file": "data/20260430_Trial11.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.8736_pxi3_analog_leader.txt",
+            "follower": "44680.8735_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.23,
+            "crestElevationMeters": 0.195582,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.07,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.07,
+              "searchStopSeconds": 93.07,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial12",
+          "label": "Trial12",
+          "day": "20260430",
+          "file": "data/20260430_Trial12.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.8916_pxi3_analog_leader.txt",
+            "follower": "44680.8916_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.6,
+            "crestElevationMeters": 0.19515633,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.45,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.45,
+              "searchStopSeconds": 93.45,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial13",
+          "label": "Trial13",
+          "day": "20260430",
+          "file": "data/20260430_Trial13.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.30m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.9057_pxi3_analog_leader.txt",
+            "follower": "44680.9057_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.28,
+            "crestElevationMeters": 0.28626908,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.81,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.81,
+              "searchStopSeconds": 92.81,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial14",
+          "label": "Trial14",
+          "day": "20260430",
+          "file": "data/20260430_Trial14.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.30m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.9180_pxi3_analog_leader.txt",
+            "follower": "44680.9180_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 53.3,
+            "crestElevationMeters": 0.28574783,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 47.83,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 47.83,
+              "searchStopSeconds": 107.83,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial15",
+          "label": "Trial15",
+          "day": "20260430",
+          "file": "data/20260430_Trial15.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.40m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.9303_pxi3_analog_leader.txt",
+            "follower": "44680.9303_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.84,
+            "crestElevationMeters": 0.37443201,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.82,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.82,
+              "searchStopSeconds": 92.82,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial16",
+          "label": "Trial16",
+          "day": "20260430",
+          "file": "data/20260430_Trial16.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.40m; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44680.9524_pxi3_analog_leader.txt",
+            "follower": "44680.9524_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.04,
+            "crestElevationMeters": 0.37339036,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.02,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.02,
+              "searchStopSeconds": 93.03,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial17",
+          "label": "Trial17",
+          "day": "20260430",
+          "file": "data/20260430_Trial17.json",
+          "description": "Distorted error function displacement; file displacement; duration=3min;",
+          "conditions": "s=2m; sf=300; h=0.875m; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44680.9655_pxi3_analog_leader.txt",
+            "follower": "44680.9655_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.38,
+            "crestElevationMeters": 0.11617978,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.83,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.83,
+              "searchStopSeconds": 93.83,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260430::Trial18",
+          "label": "Trial18",
+          "day": "20260430",
+          "file": "data/20260430_Trial18.json",
+          "description": "Distorted error function displacement; file displacement; duration=3min;",
+          "conditions": "s=2m; sf=300; h=0.875m; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44680.9791_pxi3_analog_leader.txt",
+            "follower": "44680.9791_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.03,
+            "crestElevationMeters": 0.11645775,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.53,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.53,
+              "searchStopSeconds": 93.53,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20260501",
+      "label": "2026-05-01",
+      "trials": [
+        {
+          "id": "20260501::Trial01",
+          "label": "Trial01",
+          "day": "20260501",
+          "file": "data/20260501_Trial01.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.10m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.6443_pxi3_analog_leader.txt",
+            "follower": "44681.6443_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.1,
+            "crestElevationMeters": 0.10022901,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.68,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.68,
+              "searchStopSeconds": 92.68,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial02",
+          "label": "Trial02",
+          "day": "20260501",
+          "file": "data/20260501_Trial02.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.10m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.6550_pxi3_analog_leader.txt",
+            "follower": "44681.6550_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.54,
+            "crestElevationMeters": 0.10030713,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.12,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.11,
+              "searchStopSeconds": 93.12,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial03",
+          "label": "Trial03",
+          "day": "20260501",
+          "file": "data/20260501_Trial03.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.6673_pxi3_analog_leader.txt",
+            "follower": "44681.6673_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.75,
+            "crestElevationMeters": 0.20079058,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.64,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.64,
+              "searchStopSeconds": 92.64,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial04",
+          "label": "Trial04",
+          "day": "20260501",
+          "file": "data/20260501_Trial04.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.6794_pxi3_analog_leader.txt",
+            "follower": "44681.6794_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.67,
+            "crestElevationMeters": 0.20057153,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.57,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.57,
+              "searchStopSeconds": 92.57,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial05",
+          "label": "Trial05",
+          "day": "20260501",
+          "file": "data/20260501_Trial05.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.30m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.6913_pxi3_analog_leader.txt",
+            "follower": "44681.6913_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.23,
+            "crestElevationMeters": 0.29429867,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.8,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.79,
+              "searchStopSeconds": 92.8,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial06",
+          "label": "Trial06",
+          "day": "20260501",
+          "file": "data/20260501_Trial06.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.30m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.7032_pxi3_analog_leader.txt",
+            "follower": "44681.7032_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.29,
+            "crestElevationMeters": 0.29387333,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.86,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.86,
+              "searchStopSeconds": 92.86,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial07",
+          "label": "Trial07",
+          "day": "20260501",
+          "file": "data/20260501_Trial07.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.40m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.7152_pxi3_analog_leader.txt",
+            "follower": "44681.7156_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.78,
+            "crestElevationMeters": 0.38550037,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.79,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.79,
+              "searchStopSeconds": 92.79,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial08",
+          "label": "Trial08",
+          "day": "20260501",
+          "file": "data/20260501_Trial08.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.40m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.7276_pxi3_analog_leader.txt",
+            "follower": "44681.7276_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.25,
+            "crestElevationMeters": 0.38554367,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.26,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.26,
+              "searchStopSeconds": 93.26,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial09",
+          "label": "Trial09",
+          "day": "20260501",
+          "file": "data/20260501_Trial09.json",
+          "description": "Distorted error function; file displacement; duration=3min;",
+          "conditions": "S=2m; sf=300; h=0.835m; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44681.7401_pxi3_analog_leader.txt",
+            "follower": "44681.7401_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.14,
+            "crestElevationMeters": 0.1171367,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.56,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.56,
+              "searchStopSeconds": 93.56,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial10",
+          "label": "Trial10",
+          "day": "20260501",
+          "file": "data/20260501_Trial10.json",
+          "description": "Distorted error function; file displacement; duration=3min;",
+          "conditions": "S=2m; sf=300; h=0.835m; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44681.7533_pxi3_analog_leader.txt",
+            "follower": "44681.7533_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.09,
+            "crestElevationMeters": 0.11689651,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.53,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.53,
+              "searchStopSeconds": 93.53,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial11",
+          "label": "Trial11",
+          "day": "20260501",
+          "file": "data/20260501_Trial11.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.10m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.7692_pxi3_analog_leader.txt",
+            "follower": "44681.7692_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.26,
+            "crestElevationMeters": 0.09947617,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.81,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.81,
+              "searchStopSeconds": 92.81,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial12",
+          "label": "Trial12",
+          "day": "20260501",
+          "file": "data/20260501_Trial12.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.10m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.8411_pxi3_analog_leader.txt",
+            "follower": "44681.8411_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.11,
+            "crestElevationMeters": 0.09826581,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.71,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.71,
+              "searchStopSeconds": 92.71,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial13",
+          "label": "Trial13",
+          "day": "20260501",
+          "file": "data/20260501_Trial13.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.8528_pxi3_analog_leader.txt",
+            "follower": "44681.8528_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.74,
+            "crestElevationMeters": 0.19661894,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.63,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.63,
+              "searchStopSeconds": 92.63,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial14",
+          "label": "Trial14",
+          "day": "20260501",
+          "file": "data/20260501_Trial14.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.8636_pxi3_analog_leader.txt",
+            "follower": "44681.8636_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.57,
+            "crestElevationMeters": 0.1959497,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.48,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.47,
+              "searchStopSeconds": 93.48,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial15",
+          "label": "Trial15",
+          "day": "20260501",
+          "file": "data/20260501_Trial15.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.30m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.8768_pxi3_analog_leader.txt",
+            "follower": "44681.8768_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.82,
+            "crestElevationMeters": 0.28846239,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 34.39,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 34.39,
+              "searchStopSeconds": 94.39,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial16",
+          "label": "Trial16",
+          "day": "20260501",
+          "file": "data/20260501_Trial16.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.30m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.8892_pxi3_analog_leader.txt",
+            "follower": "44681.8892_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.42,
+            "crestElevationMeters": 0.28808973,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.97,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.97,
+              "searchStopSeconds": 92.97,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial17",
+          "label": "Trial17",
+          "day": "20260501",
+          "file": "data/20260501_Trial17.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.40m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.9024_pxi3_analog_leader.txt",
+            "follower": "44681.9024_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.78,
+            "crestElevationMeters": 0.37791743,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 34.78,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 34.78,
+              "searchStopSeconds": 94.78,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial18",
+          "label": "Trial18",
+          "day": "20260501",
+          "file": "data/20260501_Trial18.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.40m; h=0.835m;",
+          "selectedFiles": {
+            "leader": "44681.9145_pxi3_analog_leader.txt",
+            "follower": "44681.9145_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.94,
+            "crestElevationMeters": 0.37733215,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.95,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.95,
+              "searchStopSeconds": 92.95,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial19",
+          "label": "Trial19",
+          "day": "20260501",
+          "file": "data/20260501_Trial19.json",
+          "description": "Distorted error function; file displacement; duration=3min;",
+          "conditions": "s=2m; sf=300; h=0.835m; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44681.9274_pxi3_analog_leader.txt",
+            "follower": "44681.9274_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 69.64,
+            "crestElevationMeters": 0.11536595,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 48.12,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 48.12,
+              "searchStopSeconds": 108.12,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501::Trial20",
+          "label": "Trial20",
+          "day": "20260501",
+          "file": "data/20260501_Trial20.json",
+          "description": "Distorted error function; file displacement; duration=3min;",
+          "conditions": "s=2m; sf=300; h=0.835m; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44681.9413_pxi3_analog_leader.txt",
+            "follower": "44681.9413_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 56.72,
+            "crestElevationMeters": 0.11467785,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 35.1,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 35.1,
+              "searchStopSeconds": 95.1,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20260501_AngledSolitary",
+      "label": "2026-05-01 Angled Solitary",
+      "trials": [
+        {
+          "id": "20260501_AngledSolitary::Trial01",
+          "label": "Trial01",
+          "day": "20260501_AngledSolitary",
+          "file": "data/20260501_AngledSolitary_Trial01.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.835m; X=3000m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44681.9701_pxi3_analog_leader.txt",
+            "follower": "44681.9701_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.91,
+            "crestElevationMeters": 0.19670277,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.77,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.77,
+              "searchStopSeconds": 92.78,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260501_AngledSolitary::Trial02",
+          "label": "Trial02",
+          "day": "20260501_AngledSolitary",
+          "file": "data/20260501_AngledSolitary_Trial02.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.835m; X=-3000m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44681.9824_pxi3_analog_leader.txt",
+            "follower": "44681.9823_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 17210,
+            "followerRows": 17211,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 43.23,
+            "crestElevationMeters": 0.19453076,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 36.1,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 36.1,
+              "searchStopSeconds": 96.1,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20260504",
+      "label": "2026-05-04",
+      "trials": [
+        {
+          "id": "20260504::Trial01",
+          "label": "Trial01",
+          "day": "20260504",
+          "file": "data/20260504_Trial01.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.10m; h=0.795m; X=13.25m;",
+          "selectedFiles": {
+            "leader": "44684.6771_pxi3_analog_leader.txt",
+            "follower": "44684.6771_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.71,
+            "crestElevationMeters": 0.10223946,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.39,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.39,
+              "searchStopSeconds": 93.39,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial02",
+          "label": "Trial02",
+          "day": "20260504",
+          "file": "data/20260504_Trial02.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.10m; h=0.795m; X=13.25m;",
+          "selectedFiles": {
+            "leader": "44684.6877_pxi3_analog_leader.txt",
+            "follower": "44684.6877_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.4,
+            "crestElevationMeters": 0.10238178,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.06,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.06,
+              "searchStopSeconds": 93.06,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial03",
+          "label": "Trial03",
+          "day": "20260504",
+          "file": "data/20260504_Trial03.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.795m; X=13.25m;",
+          "selectedFiles": {
+            "leader": "44684.6996_pxi3_analog_leader.txt",
+            "follower": "44684.6996_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.56,
+            "crestElevationMeters": 0.2052046,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.51,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.51,
+              "searchStopSeconds": 92.51,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial04",
+          "label": "Trial04",
+          "day": "20260504",
+          "file": "data/20260504_Trial04.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.795m; X=13.25m;",
+          "selectedFiles": {
+            "leader": "44684.7118_pxi3_analog_leader.txt",
+            "follower": "44684.7118_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.56,
+            "crestElevationMeters": 0.20501597,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 34.51,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 34.51,
+              "searchStopSeconds": 94.51,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial05",
+          "label": "Trial05",
+          "day": "20260504",
+          "file": "data/20260504_Trial05.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.30m; h=0.795m; X=13.25m;",
+          "selectedFiles": {
+            "leader": "44684.7239_pxi3_analog_leader.txt",
+            "follower": "44684.7239_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.67,
+            "crestElevationMeters": 0.29984863,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.26,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.26,
+              "searchStopSeconds": 93.26,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial06",
+          "label": "Trial06",
+          "day": "20260504",
+          "file": "data/20260504_Trial06.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.30m; h=0.795m; X=13.25m;",
+          "selectedFiles": {
+            "leader": "44684.7359_pxi3_analog_leader.txt",
+            "follower": "44684.7359_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.29,
+            "crestElevationMeters": 0.29947845,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.89,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.89,
+              "searchStopSeconds": 92.89,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial07",
+          "label": "Trial07",
+          "day": "20260504",
+          "file": "data/20260504_Trial07.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.30m; h=0.795m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.7509_pxi3_analog_leader.txt",
+            "follower": "44684.7509_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.77,
+            "crestElevationMeters": 0.39232113,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.79,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.79,
+              "searchStopSeconds": 93.79,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial08",
+          "label": "Trial08",
+          "day": "20260504",
+          "file": "data/20260504_Trial08.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.40m; h=0.795m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.7639_pxi3_analog_leader.txt",
+            "follower": "44684.7639_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.13,
+            "crestElevationMeters": 0.39206146,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.16,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.15,
+              "searchStopSeconds": 93.16,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial09",
+          "label": "Trial09",
+          "day": "20260504",
+          "file": "data/20260504_Trial09.json",
+          "description": "Distorted error function; file displacement; duration=3min;",
+          "conditions": "s=2m; sf=300; h=0.795m; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44684.7767_pxi3_analog_leader.txt",
+            "follower": "44684.7767_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.48,
+            "crestElevationMeters": 0.11769131,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.86,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.86,
+              "searchStopSeconds": 93.86,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial10",
+          "label": "Trial10",
+          "day": "20260504",
+          "file": "data/20260504_Trial10.json",
+          "description": "Distorted error function; file displacement; duration=3min;",
+          "conditions": "s=2m; sf=300; h=0.795m; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44684.7898_pxi3_analog_leader.txt",
+            "follower": "44684.7898_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.38,
+            "crestElevationMeters": 0.11716203,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.8,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.79,
+              "searchStopSeconds": 93.8,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial11",
+          "label": "Trial11",
+          "day": "20260504",
+          "file": "data/20260504_Trial11.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.10m; h=0.795m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.8586_pxi3_analog_leader.txt",
+            "follower": "44684.8586_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.29,
+            "crestElevationMeters": 0.10171557,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.94,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.94,
+              "searchStopSeconds": 92.94,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial12",
+          "label": "Trial12",
+          "day": "20260504",
+          "file": "data/20260504_Trial12.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.10m; h=0.795m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.8705_pxi3_analog_leader.txt",
+            "follower": "44684.8705_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.93,
+            "crestElevationMeters": 0.1014899,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.58,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.58,
+              "searchStopSeconds": 92.58,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial13",
+          "label": "Trial13",
+          "day": "20260504",
+          "file": "data/20260504_Trial13.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.795m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.8830_pxi3_analog_leader.txt",
+            "follower": "44684.8830_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.5,
+            "crestElevationMeters": 0.20231963,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.45,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.45,
+              "searchStopSeconds": 92.45,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial14",
+          "label": "Trial14",
+          "day": "20260504",
+          "file": "data/20260504_Trial14.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.795m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.8955_pxi3_analog_leader.txt",
+            "follower": "44684.8955_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.83,
+            "crestElevationMeters": 0.20225994,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.78,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.78,
+              "searchStopSeconds": 92.78,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial15",
+          "label": "Trial15",
+          "day": "20260504",
+          "file": "data/20260504_Trial15.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.30m; h=0.795m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.9072_pxi3_analog_leader.txt",
+            "follower": "44684.9072_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.99,
+            "crestElevationMeters": 0.29615967,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.58,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.58,
+              "searchStopSeconds": 92.58,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial16",
+          "label": "Trial16",
+          "day": "20260504",
+          "file": "data/20260504_Trial16.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.30m; h=0.795m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.9194_pxi3_analog_leader.txt",
+            "follower": "44684.9194_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.09,
+            "crestElevationMeters": 0.29492337,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.68,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.68,
+              "searchStopSeconds": 92.68,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial17",
+          "label": "Trial17",
+          "day": "20260504",
+          "file": "data/20260504_Trial17.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.40m; h=0.795m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.9321_pxi3_analog_leader.txt",
+            "follower": "44684.9320_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.69,
+            "crestElevationMeters": 0.38805049,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.72,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.72,
+              "searchStopSeconds": 92.72,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial18",
+          "label": "Trial18",
+          "day": "20260504",
+          "file": "data/20260504_Trial18.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.40m; h=0.795m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.9440_pxi3_analog_leader.txt",
+            "follower": "44684.9440_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.89,
+            "crestElevationMeters": 0.38703495,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.93,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.93,
+              "searchStopSeconds": 92.93,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial19",
+          "label": "Trial19",
+          "day": "20260504",
+          "file": "data/20260504_Trial19.json",
+          "description": "Distorted error function; file displacement; duration=3min;",
+          "conditions": "S=2m; sf=300; h=0.795m; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44684.9567_pxi3_analog_leader.txt",
+            "follower": "44684.9566_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.01,
+            "crestElevationMeters": 0.11593128,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.35,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.35,
+              "searchStopSeconds": 93.35,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial20",
+          "label": "Trial20",
+          "day": "20260504",
+          "file": "data/20260504_Trial20.json",
+          "description": "Distorted error function; file displacement; duration=3min;",
+          "conditions": "S=2m; sf=300; h=0.795m; ERF_S2_sf300_disp.bin;",
+          "selectedFiles": {
+            "leader": "44684.9695_pxi3_analog_leader.txt",
+            "follower": "44684.9695_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.09,
+            "crestElevationMeters": 0.11482415,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.45,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.45,
+              "searchStopSeconds": 93.45,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial21",
+          "label": "Trial21",
+          "day": "20260504",
+          "file": "data/20260504_Trial21.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.795m; X=-3000m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.9836_pxi3_analog_leader.txt",
+            "follower": "44684.9836_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.7,
+            "crestElevationMeters": 0.19897728,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.61,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.61,
+              "searchStopSeconds": 92.61,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260504::Trial22",
+          "label": "Trial22",
+          "day": "20260504",
+          "file": "data/20260504_Trial22.json",
+          "description": "Solitary wave; tsunami; duration=3min;",
+          "conditions": "H=0.20m; h=0.795m; X=3000m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44684.9949_pxi3_analog_leader.txt",
+            "follower": "44684.9949_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.79,
+            "crestElevationMeters": 0.20147383,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.68,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.68,
+              "searchStopSeconds": 92.68,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20260505_ExtraPiles",
+      "label": "2026-05-05 Extra Piles",
+      "trials": [
+        {
+          "id": "20260505_ExtraPiles::Trial01",
+          "label": "Trial01",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial01.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.10m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.7484_pxi3_analog_leader.txt",
+            "follower": "44685.7484_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.27,
+            "crestElevationMeters": 0.10176163,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.82,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.82,
+              "searchStopSeconds": 92.82,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial02",
+          "label": "Trial02",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial02.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.10m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.7588_pxi3_analog_leader.txt",
+            "follower": "44685.7588_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.24,
+            "crestElevationMeters": 0.10195853,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.85,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.85,
+              "searchStopSeconds": 92.85,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial03",
+          "label": "Trial03",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial03.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.20m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.7708_pxi3_analog_leader.txt",
+            "follower": "44685.7708_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.77,
+            "crestElevationMeters": 0.20406566,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.67,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.67,
+              "searchStopSeconds": 92.67,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial04",
+          "label": "Trial04",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial04.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.20m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.8256_pxi3_analog_leader.txt",
+            "follower": "44685.8256_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.56,
+            "crestElevationMeters": 0.20306033,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.45,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.45,
+              "searchStopSeconds": 92.45,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial05",
+          "label": "Trial05",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial05.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.30m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.8375_pxi3_analog_leader.txt",
+            "follower": "44685.8375_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.24,
+            "crestElevationMeters": 0.29695177,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.81,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.81,
+              "searchStopSeconds": 92.81,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial06",
+          "label": "Trial06",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial06.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.30m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.8511_pxi3_analog_leader.txt",
+            "follower": "44685.8511_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.48,
+            "crestElevationMeters": 0.2955304,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.05,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.04,
+              "searchStopSeconds": 93.05,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial07",
+          "label": "Trial07",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial07.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.40m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.8635_pxi3_analog_leader.txt",
+            "follower": "44685.8635_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.5,
+            "crestElevationMeters": 0.38943655,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.51,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.51,
+              "searchStopSeconds": 92.51,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial08",
+          "label": "Trial08",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial08.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.40m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.8758_pxi3_analog_leader.txt",
+            "follower": "44685.8758_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 52.52,
+            "crestElevationMeters": 0.38975279,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 47.53,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 47.53,
+              "searchStopSeconds": 107.53,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial09",
+          "label": "Trial09",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial09.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.10m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.8887_pxi3_analog_leader.txt",
+            "follower": "44685.8887_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.96,
+            "crestElevationMeters": 0.10164909,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.57,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.57,
+              "searchStopSeconds": 93.57,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial10",
+          "label": "Trial10",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial10.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.10m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.9006_pxi3_analog_leader.txt",
+            "follower": "44685.9006_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.01,
+            "crestElevationMeters": 0.10112314,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.6,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.6,
+              "searchStopSeconds": 92.6,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial11",
+          "label": "Trial11",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial11.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.20m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.9154_pxi3_analog_leader.txt",
+            "follower": "44685.9154_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.62,
+            "crestElevationMeters": 0.20278937,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.51,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.51,
+              "searchStopSeconds": 92.51,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial12",
+          "label": "Trial12",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial12.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.20m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.9267_pxi3_analog_leader.txt",
+            "follower": "44685.9267_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.87,
+            "crestElevationMeters": 0.20252426,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.76,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.76,
+              "searchStopSeconds": 92.76,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial13",
+          "label": "Trial13",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial13.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.30m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.9381_pxi3_analog_leader.txt",
+            "follower": "44685.9381_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.31,
+            "crestElevationMeters": 0.29766718,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.88,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.88,
+              "searchStopSeconds": 93.88,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial14",
+          "label": "Trial14",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial14.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.30m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.9506_pxi3_analog_leader.txt",
+            "follower": "44685.9507_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.1,
+            "crestElevationMeters": 0.2974417,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.66,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.65,
+              "searchStopSeconds": 92.66,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial15",
+          "label": "Trial15",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial15.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.40m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.9625_pxi3_analog_leader.txt",
+            "follower": "44685.9625_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.57,
+            "crestElevationMeters": 0.38830816,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.57,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.57,
+              "searchStopSeconds": 93.57,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial16",
+          "label": "Trial16",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial16.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.40m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.9745_pxi3_analog_leader.txt",
+            "follower": "44685.9745_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.68,
+            "crestElevationMeters": 0.38807932,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.69,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.69,
+              "searchStopSeconds": 92.69,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial17",
+          "label": "Trial17",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial17.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.30m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.9856_pxi3_analog_leader.txt",
+            "follower": "44685.9856_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.37,
+            "crestElevationMeters": 0.29660273,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.94,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.94,
+              "searchStopSeconds": 92.94,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260505_ExtraPiles::Trial18",
+          "label": "Trial18",
+          "day": "20260505_ExtraPiles",
+          "file": "data/20260505_ExtraPiles_Trial18.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.20m; h=0.835m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44685.9963_pxi3_analog_leader.txt",
+            "follower": "44685.9963_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.85,
+            "crestElevationMeters": 0.20185306,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.75,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.75,
+              "searchStopSeconds": 92.75,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20260506_ExtraPiles",
+      "label": "2026-05-06 Extra Piles",
+      "trials": [
+        {
+          "id": "20260506_ExtraPiles::Trial01",
+          "label": "Trial01",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial01.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.10m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.6812_pxi3_analog_leader.txt",
+            "follower": "44686.6812_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.48,
+            "crestElevationMeters": 0.10326354,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.98,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.97,
+              "searchStopSeconds": 92.98,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial02",
+          "label": "Trial02",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial02.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.10m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.6932_pxi3_analog_leader.txt",
+            "follower": "44686.6932_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.15,
+            "crestElevationMeters": 0.10295754,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.65,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.65,
+              "searchStopSeconds": 92.65,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial03",
+          "label": "Trial03",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial03.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.20m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.7036_pxi3_analog_leader.txt",
+            "follower": "44686.7036_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.93,
+            "crestElevationMeters": 0.20595811,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.76,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.76,
+              "searchStopSeconds": 92.76,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial04",
+          "label": "Trial04",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial04.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.20m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.7156_pxi3_analog_leader.txt",
+            "follower": "44686.7156_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.01,
+            "crestElevationMeters": 0.20533464,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.84,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.84,
+              "searchStopSeconds": 92.84,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial05",
+          "label": "Trial05",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial05.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.30m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.7268_pxi3_analog_leader.txt",
+            "follower": "44686.7268_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.36,
+            "crestElevationMeters": 0.30094579,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.9,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.9,
+              "searchStopSeconds": 92.9,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial06",
+          "label": "Trial06",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial06.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.30m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.7392_pxi3_analog_leader.txt",
+            "follower": "44686.7392_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.96,
+            "crestElevationMeters": 0.30002375,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.49,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.49,
+              "searchStopSeconds": 92.49,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial07",
+          "label": "Trial07",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial07.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.40m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.7511_pxi3_analog_leader.txt",
+            "follower": "44686.7511_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.93,
+            "crestElevationMeters": 0.39353578,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.91,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.9,
+              "searchStopSeconds": 92.91,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial08",
+          "label": "Trial08",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial08.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.40m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.7619_pxi3_analog_leader.txt",
+            "follower": "44686.7619_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.89,
+            "crestElevationMeters": 0.39276163,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.86,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.86,
+              "searchStopSeconds": 92.86,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial09",
+          "label": "Trial09",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial09.json",
+          "description": "Extra piles; distorted error function displacement; duration=3min;",
+          "conditions": "File displacement; S=2m; sf=300; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44686.7732_pxi3_analog_leader.txt",
+            "follower": "44686.7732_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.12,
+            "crestElevationMeters": 0.12363581,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.59,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.59,
+              "searchStopSeconds": 93.59,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial10",
+          "label": "Trial10",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial10.json",
+          "description": "Extra piles; distorted error function displacement; duration=3min;",
+          "conditions": "File displacement; S=2m; sf=300; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44686.7868_pxi3_analog_leader.txt",
+            "follower": "44686.7868_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.55,
+            "crestElevationMeters": 0.12211619,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 34.01,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 34.01,
+              "searchStopSeconds": 94.01,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial11",
+          "label": "Trial11",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial11.json",
+          "description": "Extra piles; distorted error function displacement; duration=3min;",
+          "conditions": "File displacement; S=2m; sf=300; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44686.8364_pxi3_analog_leader.txt",
+            "follower": "44686.8364_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 54.85,
+            "crestElevationMeters": 0.12204586,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.28,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.28,
+              "searchStopSeconds": 93.28,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial12",
+          "label": "Trial12",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial12.json",
+          "description": "Extra piles; distorted error function displacement; duration=3min;",
+          "conditions": "File displacement; S=2m; sf=300; h=0.875m;",
+          "selectedFiles": {
+            "leader": "44686.8500_pxi3_analog_leader.txt",
+            "follower": "44686.8500_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 30000,
+            "followerRows": 30001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 55.1,
+            "crestElevationMeters": 0.12186519,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.52,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.52,
+              "searchStopSeconds": 93.53,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial13",
+          "label": "Trial13",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial13.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.10m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.8643_pxi3_analog_leader.txt",
+            "follower": "44686.8643_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 41.39,
+            "crestElevationMeters": 0.10149222,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.85,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.85,
+              "searchStopSeconds": 93.85,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial14",
+          "label": "Trial14",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial14.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.10m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.8764_pxi3_analog_leader.txt",
+            "follower": "44686.8764_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.28,
+            "crestElevationMeters": 0.10112908,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.77,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.77,
+              "searchStopSeconds": 92.78,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial15",
+          "label": "Trial15",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial15.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.20m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.8875_pxi3_analog_leader.txt",
+            "follower": "44686.8875_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.76,
+            "crestElevationMeters": 0.2028886,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.6,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.6,
+              "searchStopSeconds": 92.6,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial16",
+          "label": "Trial16",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial16.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.20m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.8988_pxi3_analog_leader.txt",
+            "follower": "44686.8988_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.84,
+            "crestElevationMeters": 0.20321745,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.69,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.69,
+              "searchStopSeconds": 92.69,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial17",
+          "label": "Trial17",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial17.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.30m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.9109_pxi3_analog_leader.txt",
+            "follower": "44686.9109_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.12,
+            "crestElevationMeters": 0.29835346,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.65,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.65,
+              "searchStopSeconds": 92.65,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial18",
+          "label": "Trial18",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial18.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.30m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.9215_pxi3_analog_leader.txt",
+            "follower": "44686.9215_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18000,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.53,
+            "crestElevationMeters": 0.29705837,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.05,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.04,
+              "searchStopSeconds": 93.05,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial19",
+          "label": "Trial19",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial19.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.40m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.9339_pxi3_analog_leader.txt",
+            "follower": "44686.9340_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 38.1,
+            "crestElevationMeters": 0.39007868,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.05,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.04,
+              "searchStopSeconds": 93.05,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial20",
+          "label": "Trial20",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial20.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.40m; h=0.875m; X=13.25m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.9469_pxi3_analog_leader.txt",
+            "follower": "44686.9469_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 37.75,
+            "crestElevationMeters": 0.38936737,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.73,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.72,
+              "searchStopSeconds": 92.73,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial21",
+          "label": "Trial21",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial21.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.20m; h=0.875m; X=-3000m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.9577_pxi3_analog_leader.txt",
+            "follower": "44686.9577_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 39.89,
+            "crestElevationMeters": 0.19915677,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 32.73,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 32.72,
+              "searchStopSeconds": 92.73,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        },
+        {
+          "id": "20260506_ExtraPiles::Trial22",
+          "label": "Trial22",
+          "day": "20260506_ExtraPiles",
+          "file": "data/20260506_ExtraPiles_Trial22.json",
+          "description": "Extra piles; solitary wave; duration=3min;",
+          "conditions": "Tsunami; H=0.20m; h=0.875m; X=3000m; Y=10000m;",
+          "selectedFiles": {
+            "leader": "44686.9696_pxi3_analog_leader.txt",
+            "follower": "44686.9696_pxi2_analog_follower.txt"
+          },
+          "sampleInfo": {
+            "leaderRows": 18000,
+            "followerRows": 18001,
+            "leaderSampleRateHz": 100.0,
+            "followerSampleRateHz": 100.0
+          },
+          "waveTimeReference": {
+            "channel": "wg8",
+            "crestTimeSeconds": 40.28,
+            "crestElevationMeters": 0.20172154,
+            "lowpassCutoffHz": 10.0,
+            "lowpassCutoffPeriodSeconds": 0.1,
+            "referenceSearch": {
+              "method": "max wg8 crest after first wmstart pulse",
+              "wmstartTimeSeconds": 33.12,
+              "wmstartThresholdVolts": 2.0,
+              "searchStartSeconds": 33.11,
+              "searchStopSeconds": 93.12,
+              "searchDurationAfterWmstartSeconds": 60.0
+            },
+            "filter": "zero-phase FFT brick-wall low-pass before alignment/interpolation"
+          }
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "basin": {
+      "lengthM": 48.8,
+      "yMin": -13.25,
+      "yMax": 13.25,
+      "waveMakerX": 0
+    },
+    "pier": {
+      "centerX": 28.137666666666668,
+      "centerY": 0.0,
+      "lengthX": 6.2,
+      "widthY": 1.2,
+      "xMin": 25.037666666666667,
+      "xMax": 31.23766666666667,
+      "yMin": -0.6,
+      "yMax": 0.6
+    },
+    "sensors": [
+      {
+        "name": "wg1",
+        "kind": "wave",
+        "x": 7.093,
+        "y": -1.185,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg2",
+        "kind": "wave",
+        "x": 7.101,
+        "y": 1.172,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg3",
+        "kind": "wave",
+        "x": 8.168,
+        "y": -0.456,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg4",
+        "kind": "wave",
+        "x": 8.173,
+        "y": 0.434,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg5",
+        "kind": "wave",
+        "x": 8.697,
+        "y": -0.008,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg6",
+        "kind": "wave",
+        "x": 8.974,
+        "y": -0.726,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg7",
+        "kind": "wave",
+        "x": 8.967,
+        "y": 0.719,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg8",
+        "kind": "wave",
+        "x": 9.926,
+        "y": -0.005,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg9",
+        "kind": "wave",
+        "x": 15.012,
+        "y": -0.008,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg10",
+        "kind": "wave",
+        "x": 19.02,
+        "y": -0.013,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg11",
+        "kind": "wave",
+        "x": 22.052,
+        "y": 0.021,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg12",
+        "kind": "wave",
+        "x": 23.623,
+        "y": -0.014,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg13",
+        "kind": "wave",
+        "x": 25.258,
+        "y": -2.99,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg14",
+        "kind": "wave",
+        "x": 25.241,
+        "y": -0.707,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg15",
+        "kind": "wave",
+        "x": 27.042,
+        "y": -2.99,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg16",
+        "kind": "wave",
+        "x": 27.044,
+        "y": -0.713,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg17",
+        "kind": "wave",
+        "x": 28.812,
+        "y": -2.985,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "wg18",
+        "kind": "wave",
+        "x": 28.814,
+        "y": -0.713,
+        "note": "surveyed X/Y"
+      },
+      {
+        "name": "uswg1",
+        "kind": "wave",
+        "x": 9.398,
+        "y": -1.879,
+        "note": "surveyed X/Y/Z"
+      },
+      {
+        "name": "uswg2",
+        "kind": "wave",
+        "x": 9.351,
+        "y": 1.888,
+        "note": "surveyed X/Y/Z"
+      },
+      {
+        "name": "uswg3",
+        "kind": "wave",
+        "x": 25.25,
+        "y": -0.412,
+        "note": "surveyed X/Y/Z"
+      },
+      {
+        "name": "uswg4",
+        "kind": "wave",
+        "x": 25.252,
+        "y": 0.0,
+        "note": "surveyed X/Y/Z"
+      },
+      {
+        "name": "uswg5",
+        "kind": "wave",
+        "x": 27.051,
+        "y": -0.391,
+        "note": "surveyed X/Y/Z"
+      },
+      {
+        "name": "uswg6",
+        "kind": "wave",
+        "x": 27.048,
+        "y": 0.013,
+        "note": "surveyed X/Y/Z"
+      },
+      {
+        "name": "uswg7",
+        "kind": "wave",
+        "x": 28.823,
+        "y": -0.411,
+        "note": "surveyed X/Y/Z"
+      },
+      {
+        "name": "uswg8",
+        "kind": "wave",
+        "x": 28.813,
+        "y": -0.037,
+        "note": "surveyed X/Y/Z"
+      },
+      {
+        "name": "load1",
+        "kind": "load",
+        "x": 25.2568,
+        "y": 0.4064,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "load2",
+        "kind": "load",
+        "x": 25.2568,
+        "y": 0.0,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "load3",
+        "kind": "load",
+        "x": 28.8128,
+        "y": 0.0,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "press1",
+        "kind": "pressure",
+        "x": 25.2568,
+        "y": 0.3314,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "press2",
+        "kind": "pressure",
+        "x": 25.2568,
+        "y": 0.4814,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "press3",
+        "kind": "pressure",
+        "x": 27.5428,
+        "y": -0.075,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "press4",
+        "kind": "pressure",
+        "x": 27.5428,
+        "y": 0.075,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "press5",
+        "kind": "pressure",
+        "x": 27.5428,
+        "y": 0.3314,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "press6",
+        "kind": "pressure",
+        "x": 27.5428,
+        "y": 0.4814,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "press7",
+        "kind": "pressure",
+        "x": 29.1168,
+        "y": -0.075,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "press8",
+        "kind": "pressure",
+        "x": 29.1168,
+        "y": 0.075,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "press9",
+        "kind": "pressure",
+        "x": 29.1168,
+        "y": 0.3314,
+        "note": "instrument-location workbook"
+      },
+      {
+        "name": "press10",
+        "kind": "pressure",
+        "x": 29.1168,
+        "y": 0.4814,
+        "note": "instrument-location workbook"
+      }
+    ]
+  }
+}

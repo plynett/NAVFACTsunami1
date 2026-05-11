@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NAVFAC Tsunami Processing Notes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="doc-page">
+  <main class="doc-shell">
+    <header class="doc-topbar">
+      <div>
+        <div class="eyebrow">OSU DWB</div>
+        <h1>NAVFAC Tsunami Processing Notes</h1>
+      </div>
+      <a class="doc-link" href="index.html">Back to viewer</a>
+    </header>
+
+    <article id="readmeContent" class="doc-card">
+      <p>Loading processing documentation...</p>
+    </article>
+  </main>
+
+  <script>
+    const content = document.querySelector("#readmeContent");
+
+    fetch("README.md")
+      .then((response) => {
+        if (!response.ok) throw new Error(`README.md returned ${response.status}`);
+        return response.text();
+      })
+      .then((markdown) => {
+        content.innerHTML = renderMarkdown(markdown);
+      })
+      .catch((error) => {
+        content.innerHTML = `<h2>Could not load README.md</h2><p>${escapeHtml(error.message)}</p>`;
+      });
+
+    function renderMarkdown(markdown) {
+      const lines = markdown.replace(/\r\n/g, "\n").split("\n");
+      const html = [];
+      let paragraph = [];
+      let listType = null;
+      let inCode = false;
+      let codeLines = [];
+      let tableLines = [];
+
+      function flushParagraph() {
+        if (!paragraph.length) return;
+        html.push(`<p>${formatInline(paragraph.join(" "))}</p>`);
+        paragraph = [];
+      }
+
+      function flushList() {
+        if (!listType) return;
+        html.push(`</${listType}>`);
+        listType = null;
+      }
+
+      function flushCode() {
+        if (!inCode) return;
+        html.push(`<pre><code>${escapeHtml(codeLines.join("\n"))}</code></pre>`);
+        codeLines = [];
+        inCode = false;
+      }
+
+      function flushTable() {
+        if (!tableLines.length) return;
+        const rows = tableLines
+          .filter((line) => !/^\|\s*-/.test(line))
+          .map((line) => line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((cell) => cell.trim()));
+        if (rows.length) {
+          const [head, ...body] = rows;
+          html.push("<table>");
+          html.push(`<thead><tr>${head.map((cell) => `<th>${formatInline(cell)}</th>`).join("")}</tr></thead>`);
+          html.push("<tbody>");
+          body.forEach((row) => {
+            html.push(`<tr>${row.map((cell) => `<td>${formatInline(cell)}</td>`).join("")}</tr>`);
+          });
+          html.push("</tbody></table>");
+        }
+        tableLines = [];
+      }
+
+      for (const line of lines) {
+        if (line.startsWith("```")) {
+          flushParagraph();
+          flushList();
+          flushTable();
+          if (inCode) {
+            flushCode();
+          } else {
+            inCode = true;
+            codeLines = [];
+          }
+          continue;
+        }
+
+        if (inCode) {
+          codeLines.push(line);
+          continue;
+        }
+
+        if (/^\|.*\|$/.test(line.trim())) {
+          flushParagraph();
+          flushList();
+          tableLines.push(line);
+          continue;
+        }
+        flushTable();
+
+        if (!line.trim()) {
+          flushParagraph();
+          flushList();
+          continue;
+        }
+
+        const heading = line.match(/^(#{1,3})\s+(.+)$/);
+        if (heading) {
+          flushParagraph();
+          flushList();
+          const level = heading[1].length;
+          html.push(`<h${level}>${formatInline(heading[2])}</h${level}>`);
+          continue;
+        }
+
+        const bullet = line.match(/^\s*-\s+(.+)$/);
+        if (bullet) {
+          flushParagraph();
+          if (listType !== "ul") {
+            flushList();
+            listType = "ul";
+            html.push("<ul>");
+          }
+          html.push(`<li>${formatInline(bullet[1])}</li>`);
+          continue;
+        }
+
+        const numbered = line.match(/^\s*\d+\.\s+(.+)$/);
+        if (numbered) {
+          flushParagraph();
+          if (listType !== "ol") {
+            flushList();
+            listType = "ol";
+            html.push("<ol>");
+          }
+          html.push(`<li>${formatInline(numbered[1])}</li>`);
+          continue;
+        }
+
+        paragraph.push(line.trim());
+      }
+
+      flushCode();
+      flushTable();
+      flushParagraph();
+      flushList();
+      return html.join("\n");
+    }
+
+    function formatInline(text) {
+      return escapeHtml(text).replace(/`([^`]+)`/g, "<code>$1</code>");
+    }
+
+    function escapeHtml(text) {
+      return text
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+  </script>
+</body>
+</html>

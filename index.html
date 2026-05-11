@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NAVFAC Tsunami Test Viewer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="eyebrow">OSU DWB</div>
+        <h1>NAVFAC Tsunami</h1>
+        <p>Static experiment data viewer</p>
+      </div>
+      <nav id="trialNav" class="trial-nav" aria-label="Trial list"></nav>
+      <div class="brand-actions sidebar-actions">
+        <a class="brand-link" href="processing.html">Processing Notes</a>
+        <div id="downloadLinks" class="download-links">
+          <span class="download-note">Loading downloads...</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div id="trialKicker" class="eyebrow">Loading</div>
+          <h2 id="trialTitle">Trial viewer</h2>
+          <p id="trialMeta" class="trial-meta"></p>
+        </div>
+        <div class="window-badge">Wave-time window: -5 to 55 s</div>
+      </header>
+
+      <section class="tabs" aria-label="Sensor categories">
+        <button class="tab active" data-tab="wave">Wave gages</button>
+        <button class="tab" data-tab="pressure">Pressure sensors</button>
+        <button class="tab" data-tab="load">Load cells</button>
+      </section>
+
+      <section class="viewer-grid">
+        <article class="layout-card">
+          <div class="card-header">
+            <div>
+              <h3 id="layoutTitle">Layout</h3>
+              <p id="layoutHint">Click a sensor location to plot its data.</p>
+            </div>
+          </div>
+          <div id="layoutMount" class="layout-mount"></div>
+        </article>
+
+        <article class="plot-card">
+          <div class="card-header">
+            <div>
+              <h3 id="plotTitle">Data</h3>
+              <p id="plotSubtitle">Select a sensor in the layout above.</p>
+            </div>
+          </div>
+          <div id="plotMount" class="plot-mount"></div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <div id="errorPanel" class="error-panel hidden"></div>
+  <script src="vendor/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
